@@ -7,13 +7,16 @@
 
 <a href="https://www.linkedin.com/in/mahmoud-ibrahim-68919b2a5/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="https://wa.me/201140342818?text=Hello%2C%20I%20would%20like%20to%20contact%20you." target="_blank">
-  <img src="https://img.shields.io/badge/WhatsApp-Contact%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+  <img src="https://img.shields.io/badge/WhatsApp-Contact%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
   <a href="mahmoud15107@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-</a>
+
 </div>
 
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mahmoud011-del&style=for-the-badge&color=blue&label=PROFILE+VIEWS" alt="Profile Views"/>
+</div>
 ## 👋 About Me
 
 I'm a **Junior Software Engineer** focused on **Front-End Development** and currently learning **Back-End Development**.
