@@ -25,25 +25,24 @@ I'm a **Junior Software Engineer** focused on **Front-End Development** and curr
 
 **Front-End**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap" />
 
 **Back-End (Learning)**
 
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+<img src="https://skillicons.dev/icons?i=mysql,supabase" alt="MySQL, Supabase" />
+
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-E44C30?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code, Figma" />
+
+**AI Tools**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
 
 ## 🚀 Featured Projects
 
@@ -54,4 +53,4 @@ I'm a **Junior Software Engineer** focused on **Front-End Development** and curr
 - **Kemet University Management System**: Final project of the EraaSoft Front-End program.
 - **[Book Store](https://github.com/Mahmoud011-del/Book_Store)**: AI-assisted full-stack web app.
   *PHP · MySQL · JavaScript*
-- **JavaScript 50 Projects**: Ongoing hands-on practice with HTML, CSS and JavaScript.
+- **[JavaScript 50 Projects](https://github.com/Mahmoud011-del/JavaScript-50-Projects)**: Ongoing hands-on practice with HTML, CSS and JavaScript.
