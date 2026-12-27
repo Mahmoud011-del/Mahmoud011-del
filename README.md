@@ -1,139 +1,54 @@
-
 <div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="60%" alt="Hello Coders"/>
-
-# Hi, I'm Mahmoud Ibrahim 👋
-
-### Front-End Developer | Computer Studies Student
-
-<p>
-  Passionate about building modern, responsive web applications
-  and continuously improving my software engineering skills.
-</p>
-
-<a href="https://github.com/Mahmoud011-del">
-  <img src="https://komarev.com/ghpvc/?username=Mahmoud011-del&style=flat&color=blue&label=PROFILE+VIEWS" alt="Profile Views"/>
-</a>
-
-<a href="https://github.com/Mahmoud011-del?tab=followers">
-  <img src="https://img.shields.io/github/followers/Mahmoud011-del?style=flat&color=blue&label=Followers" alt="GitHub Followers"/>
-</a>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 Computer Studies student at Arab Open University (AOU).
-- 💻 Focused on **Front-End Development**.
-- ⚛️ Building projects with **JavaScript and React**.
-- 🎨 Interested in creating clean, responsive, and user-friendly interfaces.
-- 🧠 Improving my understanding of **Software Engineering and Problem Solving**.
-- 🚀 Always learning, building, and challenging myself.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### Front-End Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind" alt="Frontend Skills"/>
-</p>
-
-### Programming & Currently Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,sass,php" alt="Programming Languages"/>
-</p>
-
-### Database & Backend Basics
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,supabase" alt="Database Technologies"/>
-</p>
-
-### Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" alt="Development Tools"/>
-</p>
-
----
-
-## 📚 Currently Learning
-
-- Advanced JavaScript concepts.
-- React and component-based architecture.
-- TypeScript.
-- Sass and CSS architecture.
-- Software Engineering principles.
-- Clean Code and SOLID principles.
-
----
-
-## 🚀 Featured Projects
-
-### 1. JavaScript Projects
-
-A collection of practical JavaScript projects built to improve my problem-solving and programming skills.
-
-### 2. Book Store
-
-A web-based bookstore project built using PHP and MySQL.
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/Mahmoud011-del">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mahmoud011-del&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-</a>
-
-<a href="https://github.com/Mahmoud011-del">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahmoud011-del&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Mahmoud+Ibrahim;Junior+Software+Engineer;Front-End+Developer+%7C+Learning+Back-End" alt="Mahmoud Ibrahim, Junior Software Engineer" />
 
 <br>
 
-<img src="https://streak-stats.demolab.com?user=Mahmoud011-del&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 
 </div>
 
----
+## 👋 About Me
 
-## 💡 My Development Cycle
+I'm a **Junior Software Engineer** focused on **Front-End Development** and currently learning **Back-End Development**.
 
-<div align="center">
+- 🎓 Fourth-year Computer Studies student at the **Arab Open University (AOU)**, Egypt
+- 💻 I build web interfaces with **JavaScript, TypeScript, React and Next.js**
+- ⚙️ Expanding into **APIs and databases** on the back-end
+- 📚 Trained in the **EraaSoft** Front-End program (6 months, 2026)
+- 💼 Open to **Front-End** and **Junior Full-Stack** opportunities
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="12%" alt="Debugging"/>
+## 🛠️ Tech Stack
 
-&nbsp;&nbsp;&nbsp;&nbsp;
+**Front-End**
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="12%" alt="It Works"/>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 
-&nbsp;&nbsp;&nbsp;&nbsp;
+**Back-End (Learning)**
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="12%" alt="Unexpected Result"/>
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 
-<p><b>Code → Debug → Fix → Repeat 🔁</b></p>
+**Tools**
 
-</div>
+![Git](https://img.shields.io/badge/Git-E44C30?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
----
+## 🚀 Featured Projects
 
-<div align="center">
-
-### Thanks for visiting my profile! ⭐
-
-**Keep Learning. Keep Building. Keep Growing.**
-
-<a href="https://github.com/Mahmoud011-del">
-  <img src="https://img.shields.io/badge/GitHub-Mahmoud011--del-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-
-</div>
+- **LearnFlow** 🚧 Corporate LMS for employee training and progress tracking (graduation project).
+  *Planned: React · TypeScript · Tailwind CSS · Supabase*
+- **Book Shop**: E-commerce app.
+  *Next.js · TypeScript*
+- **Kemet University Management System**: Final project of the EraaSoft Front-End program.
+- **[Book Store](https://github.com/Mahmoud011-del/Book_Store)**: AI-assisted full-stack web app.
+  *PHP · MySQL · JavaScript*
+- **JavaScript 50 Projects**: Ongoing hands-on practice with HTML, CSS and JavaScript.
