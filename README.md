@@ -17,7 +17,7 @@ I'm a **Junior Software Engineer** focused on **Front-End Development** and curr
 
 - 🎓 Fourth-year Computer Studies student at the **Arab Open University (AOU)**, Egypt
 - 💻 I build web interfaces with **JavaScript, TypeScript, React and Next.js**
-- ⚙️ Expanding into **APIs and databases** on the back-end
+- ⚙️ Learning **Node.js**, APIs and databases on the back-end
 - 📚 Trained in the **EraaSoft** Front-End program (6 months, 2026)
 - 💼 Open to **Front-End** and **Junior Full-Stack** opportunities
 
@@ -29,20 +29,18 @@ I'm a **Junior Software Engineer** focused on **Front-End Development** and curr
 
 **Back-End (Learning)**
 
-<img src="https://skillicons.dev/icons?i=mysql,supabase" alt="MySQL, Supabase" />
-
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=nodejs,mysql,supabase" alt="Node.js, MySQL, Supabase" />
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code, Figma" />
-
-**AI Tools**
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" alt="Git, GitHub, VS Code, Figma, Postman" />
+  <img src="https://github.com/apidog.png?size=96" width="48" height="48" alt="Apidog" title="Apidog" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-avatar@2.12.0/avatars/claude.webp" width="48" height="48" alt="Claude" title="Claude" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-avatar@2.12.0/avatars/antigravity.webp" width="48" height="48" alt="Antigravity" title="Antigravity" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-avatar@2.12.0/avatars/githubcopilot.webp" width="48" height="48" alt="GitHub Copilot" title="GitHub Copilot" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-avatar@2.12.0/avatars/openai.webp" width="48" height="48" alt="ChatGPT" title="ChatGPT" />
+</p>
 
 ## 🚀 Featured Projects
 
