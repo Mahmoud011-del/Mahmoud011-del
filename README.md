@@ -36,6 +36,11 @@ I'm a **Junior Software Engineer** focused on **Front-End Development** and curr
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" alt="Git, GitHub, VS Code, Figma, Postman" />
   <img src="https://github.com/apidog.png?size=96" width="48" height="48" alt="Apidog" title="Apidog" />
+</p>
+
+**AI-Assisted Development**
+
+<p>
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-avatar@2.12.0/avatars/claude.webp" width="48" height="48" alt="Claude" title="Claude" />
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-avatar@2.12.0/avatars/antigravity.webp" width="48" height="48" alt="Antigravity" title="Antigravity" />
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-avatar@2.12.0/avatars/githubcopilot.webp" width="48" height="48" alt="GitHub Copilot" title="GitHub Copilot" />
